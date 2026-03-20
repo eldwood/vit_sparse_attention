@@ -1,0 +1,38 @@
+# ===== 不提交的目录（用 / 开头确保从根目录匹配）=====
+/Twilight-main/
+/vit_twilight/
+/results/
+/相关文档/
+
+# ===== 不提交的根目录文件 =====
+/pic.md
+/bg.md
+/profile_attention.py
+/validation_label.txt
+
+# ===== 实验输出 csv =====
+*.csv
+experiment_log.csv
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+*.egg
+
+# ===== IDE / 编辑器 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== 其他 =====
+*.log
+.DS_Store
+Thumbs.db
